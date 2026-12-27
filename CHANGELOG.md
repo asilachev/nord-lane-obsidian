@@ -37,6 +37,7 @@ All notable changes to Nord Lane. The format follows [Keep a Changelog](https://
 
 ### Fixed
 
+- Tables, the dashboard kit (`nl-*`) and cover cards (`gc-*`) follow Settings › Appearance › Font size: their sizes are written in `--nl-px` (`--font-text-size / 16`), so they scale with note text while the interface keeps its sizes. At the default 16 px nothing changes ([#21](https://github.com/asilachev/nord-lane-obsidian/issues/21)).
 - The live harness keeps working when its window is behind others, because background throttling is off and every wait runs in Node. It handles several notes per phone run, opening notes with `openLinkText`, which works in mobile emulation. Phone screenshots are taken screen by screen, since full-height captures came out blank in mobile mode. `open.mjs`, which duplicated `view.mjs`, is gone.
 - Callout titles and icons take their type's Nord colour again (Obsidian 1.15 reads `--callout-color` as a whole colour), and the tint behind each callout is a little stronger, so a warning no longer looks like a note.
 
